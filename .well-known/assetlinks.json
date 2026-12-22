@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.abdullahaltaher955.twa",
+        "sha256_cert_fingerprints": ["FA:D0:28:CD:53:56:A6:67:3F:07:DF:66:2A:01:4A:C7:FA:9D:FE:F4:4C:5E:E1:3E:81:9D:8E:49:16:F9:A1:36"]
+      }
+    }]
